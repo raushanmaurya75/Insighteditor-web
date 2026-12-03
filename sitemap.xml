@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Sitemap for Insight Editor (evergreen site — no changefreq, no lastmod).
-     https://raushanmaurya75.github.io/Insighteditor-web is a deploy-time placeholder: replace it with the deployment origin
-     (no trailing slash) on each host, e.g. https://raushanmaurya75.github.io/insighteditor-web
-     for GitHub Pages or the Vercel project origin for Vercel. -->
+     Vercel deployment: https://insighteditor-web.vercel.app -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <!-- Homepage: Insight Editor — Instagram Insights Editor App & APK -->
   <url>
-    <loc>https://raushanmaurya75.github.io/Insighteditor-web/</loc>
+    <loc>https://insighteditor-web.vercel.app/</loc>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://raw.githubusercontent.com/raushanmaurya75/insighteditor/main/assets/image.webp</image:loc>
@@ -44,19 +42,19 @@
 
   <!-- Insight Editor APK Download (dedicated download page) -->
   <url>
-    <loc>https://raushanmaurya75.github.io/Insighteditor-web/insights-editor-apk</loc>
+    <loc>https://insighteditor-web.vercel.app/insights-editor-apk</loc>
     <priority>0.9</priority>
   </url>
 
   <!-- Instagram Insights Editor APK for Whop (guide) -->
   <url>
-    <loc>https://raushanmaurya75.github.io/Insighteditor-web/instagram-insights-editor-apk-for-whop</loc>
+    <loc>https://insighteditor-web.vercel.app/instagram-insights-editor-apk-for-whop</loc>
     <priority>0.8</priority>
   </url>
 
   <!-- Instagram Analytics Editor (feature guide) -->
   <url>
-    <loc>https://raushanmaurya75.github.io/Insighteditor-web/instagram-analytics-editor</loc>
+    <loc>https://insighteditor-web.vercel.app/instagram-analytics-editor</loc>
     <priority>0.8</priority>
   </url>
 

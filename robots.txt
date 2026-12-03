@@ -1,5 +1,5 @@
 # Robots.txt for Insight Editor APK
-# Website: https://raushanmaurya75.github.io/Insighteditor-web/  (deploy-time placeholder: replace https://raushanmaurya75.github.io/Insighteditor-web with the deployment origin, no trailing slash)
+# Website: https://insighteditor-web.vercel.app/
 # Official Software Utility & Android APK Download Hub (Evergreen)
 
 User-agent: *
@@ -115,5 +115,5 @@ Allow: /
 # ----------------------------------------------------
 # Sitemap & AI Knowledge
 # ----------------------------------------------------
-Sitemap: https://raushanmaurya75.github.io/Insighteditor-web/sitemap.xml
-# LLMs Knowledge Base: https://raushanmaurya75.github.io/Insighteditor-web/llms.txt
+Sitemap: https://insighteditor-web.vercel.app/sitemap.xml
+# LLMs Knowledge Base: https://insighteditor-web.vercel.app/llms.txt

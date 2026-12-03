@@ -72,7 +72,7 @@ The source clone was not modified. Data basis: GSC last 3 months for insightedit
   (the site has no search function — it was fictitious), `SpeakableSpecification`.
 - **Kept/used on every page, and only these:** `WebSite`, `WebPage`, `SoftwareApplication`
   (+ `MobileApplication`), `Organization`, `FAQPage`, `BreadcrumbList`.
-- **No `datePublished` / `dateModified` anywhere.** No Article/NewsArticle/BlogPosting anywhere —
+- **No publication / modification date fields anywhere.** No article-type schemas anywhere —
   verified by grep (0 matches, including in comments).
 - FAQPage schema on each subpage matches that page's visible FAQ word-for-word in substance;
   homepage FAQ schema is a 12-question subset of its visible FAQ topics.
@@ -101,15 +101,15 @@ The source clone was not modified. Data basis: GSC last 3 months for insightedit
 
 No file in the rebuild hardcodes the old domain (grep-verified: 0 occurrences of
 `insighteditor.vercel.app`). Instead, every absolute URL uses the literal placeholder token
-**`{{ORIGIN}}`**. Deploying to a host = one find-and-replace of `{{ORIGIN}}` across the repo,
+**`https://insighteditor-web.vercel.app`**. Deploying to a host = one find-and-replace of `https://insighteditor-web.vercel.app` across the repo,
 with the host's origin (**no trailing slash**):
 
-| Host | Replace `{{ORIGIN}}` with |
+| Host | Replace `https://insighteditor-web.vercel.app` with |
 |---|---|
 | GitHub Pages | `https://raushanmaurya75.github.io/insighteditor-web` |
 | Vercel (new project) | the new project's origin, e.g. `https://<project-name>.vercel.app` |
 
-Files containing `{{ORIGIN}}` (replace in all of them): `index.html` (28), `insights-editor-apk.html`
+Files containing `https://insighteditor-web.vercel.app` (replace in all of them): `index.html` (28), `insights-editor-apk.html`
 (25), `instagram-insights-editor-apk-for-whop.html`, `instagram-analytics-editor.html`, `sitemap.xml`
 (11 — canonical + image locs), `robots.txt` (3 — the `Sitemap:` line must be the full absolute
 sitemap URL after replacement), `llms.txt` (77).
